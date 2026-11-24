@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "displayName": "NYC-10A-Boardroom",
+      "product": "Cisco Room Kit Pro",
+      "connectionStatus": "connected",
+      "software": "RoomOS 11.20"
+    },
+    {
+      "displayName": "NYC-10B-Huddle",
+      "product": "Cisco Room Bar",
+      "connectionStatus": "disconnected",
+      "software": "RoomOS 11.20"
+    },
+    {
+      "displayName": "NYC-12A-Training",
+      "product": "Cisco Board Pro 75",
+      "connectionStatus": "connected_with_issues",
+      "software": "RoomOS 11.19"
+    },
+    {
+      "displayName": "NJ-02C-Desk",
+      "product": "Cisco Desk Pro",
+      "connectionStatus": "connected",
+      "software": "RoomOS 11.20"
+    }
+  ]
+}
