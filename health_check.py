@@ -49,3 +49,12 @@ with open(report_file, "w", newline="") as f:
     writer.writerows(results)
 
 print(f"\nReport saved: {report_file.name}")
+
+# Count how many rooms failed
+fail_count = 0
+
+for room in results:
+    if room["result"] == "FAIL":
+        fail_count = fail_count + 1
+
+print(f"Summary: {fail_count} of {len(results)} rooms need attention")
